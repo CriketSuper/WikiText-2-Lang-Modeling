@@ -1,0 +1,30 @@
+# Local datasets and Hugging Face cache
+/wikitext_data/
+
+# Trained models and training artifacts
+/models/
+/history/
+*.pt
+*.pth
+*.npz
+
+# Hugging Face / cache directories
+.cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
